@@ -1,6 +1,6 @@
 # FAQ
 
-## How to Push Runtime Docker Image to private Registry
+## How to Push Docker Image to PaddleCloud Private Registry
 
 1. Add `bootstrapper:5000` insecure-registries to Docker.
   1. Linux: Edit `/etc/docker/daemon.json`:
