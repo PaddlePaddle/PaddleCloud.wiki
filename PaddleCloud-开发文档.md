@@ -54,5 +54,6 @@
   ```
 - 构建PFS Server端的Docker Image:
   ```bash
-    cd <project_root>/docker/pfs && sh build.sh
+  cd <project_root>/go/cmd/paddlecloud && GOOS=linux GOARCH=amd64 go build
+  cd <project_root>/go && docker build . -t <pfs-docker-image-name>
   ```
