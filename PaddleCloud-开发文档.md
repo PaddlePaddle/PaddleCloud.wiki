@@ -52,8 +52,15 @@
   ```bash
   cd <project_root>/go/cmd/paddlecloud && go build
   ```
-- 构建PFS Server端的Docker Image:
-  ```bash
-  cd <project_root>/go/cmd/paddlecloud && GOOS=linux GOARCH=amd64 go build
-  cd <project_root>/go && docker build . -t <pfs-docker-image-name>
-  ```
+- PFSServer
+  - 构建PFS Server端的Docker Image:
+    ```bash
+    cd <project_root>/go/cmd/paddlecloud && GOOS=linux GOARCH=amd64 go build
+    cd <project_root>/go && docker build . -t <pfs-docker-image-name>
+    ```
+  - 基于Kubernets的部署：
+    首先需要改动`pfs_service.yaml`和`pfs_deployment.yaml`里边的配置项目，然后在启动，如
+    ````
+    kubectrl create -f pfs_service.yaml
+    kubectrl create -f pfs_deployment.yaml
+    ```
