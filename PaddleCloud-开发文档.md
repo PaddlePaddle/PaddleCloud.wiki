@@ -18,10 +18,10 @@
   |--static                  // 静态文件存储目录，包括css，js以及图片等
   `--paddlecloud
     |-- settings.py          // Django的配置文件
-    `-- templates            // HTML模板文件
+    `-- templates            // HTML模板文件,index，footer等
 ``` 
 
-## 如何开发新的API
+## 如何添加新的API
   - 创建新的View实例,并实现不同HTTP请求(get/post/put/update/...)的处理逻辑,例如：
     ```python
     class JobsView(APIView):
