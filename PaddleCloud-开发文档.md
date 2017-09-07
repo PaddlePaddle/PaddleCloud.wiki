@@ -60,8 +60,10 @@
     ```
   - 基于Kubernets的部署：
     首先需要改动`pfs_service.yaml`和`pfs_deployment.yaml`里边的配置项目，然后在启动，如
-    ````
+
+    ```bash
     kubectrl create -f pfs_service.yaml
     kubectrl create -f pfs_deployment.yaml
     ```
+
     配置文件模板在：<project_root>/k8s/
