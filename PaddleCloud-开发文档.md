@@ -21,6 +21,20 @@
     `-- templates            // HTML模板文件
 ``` 
 
+## 如何开发新的API
+  - 创建新的View实例,并实现相关的HTTP方法(get/post/put/update/...),例如：
+    ```python
+    class JobsView(APIView):
+    permission_classes = (permissions.IsAuthenticated,)
+
+    def get(self, request, format=None):
+        ...
+    ```   
+  - 在`padlecloud/paddlecloud/urls.py`中添加新的URL并绑定到上一步创建的View中：
+    ```python
+    url(r"^api/v1/jobs/", paddlejob.views.JobsView.as_view()),
+    ```
+
 ## 部署/构建方法
 - PaddleCloud Server
   - 构建Server端的Docker Image：
