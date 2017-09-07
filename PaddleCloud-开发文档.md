@@ -52,3 +52,7 @@
   ```bash
   cd <project_root>/go/cmd/paddlecloud && go build
   ```
+- 构建PFS Server端的Docker Image:
+  ```bash
+    cd <project_root>/docker/pfs && sh build.sh
+  ```
