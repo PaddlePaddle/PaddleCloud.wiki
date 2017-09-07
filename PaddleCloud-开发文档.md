@@ -23,7 +23,10 @@
 
 ## 部署/构建方法
 - PaddleCloud Server
-  - 构建Server端的Docker Image： `cd <project_root> && docker build -t paddlepaddle/paddlecloud .`
+  - 构建Server端的Docker Image：
+    ```bash
+      cd <project_root> && docker build -t paddlepaddle/paddlecloud .
+    ```
   - 基于Kubernetes的部署：https://github.com/PaddlePaddle/cloud#run-on-kubernetes
   - 本地部署：https://github.com/PaddlePaddle/cloud#run-locally-without-docker
 - PaddleCloud Client
