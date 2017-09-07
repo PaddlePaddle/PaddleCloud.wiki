@@ -9,17 +9,20 @@
 |--doc                       // 一些Design Doc和使用文档
 |--docker                    // 用来构建Job/PFS-Server的Docker Image的一些脚本
 |--go
-  |--paddlecloud             // PaddleCloud客户端源码
-  |--filemanager             // PFS客户端/服务端源码
-  `--cmd
-    |--paddlecloud           // PaddleCloud客户端主函数入口(包括PFS的客户端）
-    `--pfsserver             // PFS Server的主函数入口 
-|--k8s                       // 一些k8s的启动脚本
-`--paddlecloud               //PaddleCloud Server代码，基于Django框架的WebServer.
-  |--static                  // 静态文件存储目录，包括css，js以及图片等
-  `--paddlecloud
+  |-- paddlecloud             // PaddleCloud客户端源码
+  |-- filemanager             // PFS客户端/服务端源码
+  `-- cmd
+    |-- paddlecloud           // PaddleCloud客户端主函数入口(包括PFS的客户端）
+    `-- pfsserver             // PFS Server的主函数入口 
+|-- k8s                       // 一些k8s的启动脚本
+`-- paddlecloud               // PaddleCloud Server源码，基于Django REST Framework实现的WebServer.
+  |-- static                  // 全局静态文件存储目录，包括css，js以及图片等
+  |-- notebook                // Jupyter Notebook相关的API实现，以及用户注册/登录等相关API的实现
+  |-- paddlejob               // 在Kubernetes集群启动PaddlePaddle Job相关的源码
+  `-- paddlecloud
     |-- settings.py          // Django的配置文件
     `-- templates            // HTML模板文件，包括首页，Footer等。
+   
 ``` 
 
 ## 如何添加新的API
