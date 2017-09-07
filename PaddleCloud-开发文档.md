@@ -1,24 +1,25 @@
 ## 一些概念
-- **PaddleCloud-Server**: 基于Django开发的WebServer，包括网站页面的serve，提交Kubernetes的逻辑实现
-- **PaddleCloud-Client**：基于Go语言开发的命令行程序，实现了提交PaddleCloud集群任务，操作PaddleCloud File System（PFS）的逻辑。
-- **PFS**：PaddleCloud提供的云端文件存储，支持基本的上传/下载/删除等文件操作。
+- **PaddleCloud Server**: 基于Django开发的WebServer，包括网站页面的serve，提交Kubernetes的逻辑实现
+- **PaddleCloud Client**：基于Go语言开发的命令行程序，实现了提交PaddleCloud集群任务的逻辑，同时也是PaddleCloud File System（PFS）的客户端，可以在本地操作云端数据。
+- **PFS Server**：PaddleCloud提供的云端文件存储，实现了对大文件的上传/下载/上传等操作。
 
 ## 主要目录结构说明
 ```bash
 |--demo                      // 提交PaddleCloud集群训练的Demo代码
 |--doc                       // 一些Design Doc和使用文档
 |--docker                    // 用来构建Job/PFS-Server的Docker Image的一些脚本
-`--go
-  |--paddlecloud             // PaddleCloud客户端
-  |--filemanager             // PFS客户端
+|--go
+  |--paddlecloud             // PaddleCloud客户端源码
+  |--filemanager             // PFS客户端/服务端源码
   `--cmd
-    `-paddlecloud            // PaddleCloud客户端主函数入口(包括PFS的客户端）
+    |--paddlecloud           // PaddleCloud客户端主函数入口(包括PFS的客户端）
+    `--pfsserver             // PFS Server的主函数入口 
 |--k8s                       // 一些k8s的启动脚本
 `--paddlecloud               //PaddleCloud Server代码，基于Django框架的WebServer.
   |--static                  // 静态文件存储目录，包括css，js以及图片等
   `--paddlecloud
     |-- settings.py          // Django的配置文件
-    `-- templates            // HTML模板文件,index，footer等
+    `-- templates            // HTML模板文件，包括首页，Footer等。
 ``` 
 
 ## 如何添加新的API
