@@ -1,7 +1,7 @@
 ## 一些概念
-- PaddleCloud-Server: 基于Django开发的WebServer，包括网站页面的serve，提交Kubernetes的逻辑实现
-- PaddleCloud-Client：基于Go语言开发的命令行程序，实现了提交PaddleCloud集群任务，操作PaddleCloud File System（PFS）的逻辑。
-- PFS：PaddleCloud提供的云端文件存储，支持基本的上传/下载/删除等文件操作。
+- **PaddleCloud-Server**: 基于Django开发的WebServer，包括网站页面的serve，提交Kubernetes的逻辑实现
+- **PaddleCloud-Client**：基于Go语言开发的命令行程序，实现了提交PaddleCloud集群任务，操作PaddleCloud File System（PFS）的逻辑。
+- **PFS**：PaddleCloud提供的云端文件存储，支持基本的上传/下载/删除等文件操作。
 
 ## 主要目录结构说明
 ```bash
