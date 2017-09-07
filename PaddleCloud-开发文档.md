@@ -17,11 +17,11 @@
 |-- k8s                       // 一些k8s的启动脚本
 `-- paddlecloud               // PaddleCloud Server源码，基于Django REST Framework实现的WebServer.
   |-- static                  // 全局静态文件存储目录，包括css，js以及图片等
-  |-- notebook                // Jupyter Notebook相关的API实现，以及用户注册/登录等相关API的实现
+  |-- notebook                // Jupyter Notebook相关的API实现以及用户注册/登录等相关API的实现。
   |-- paddlejob               // 在Kubernetes集群启动PaddlePaddle Job相关的源码
   `-- paddlecloud
-    |-- settings.py          // Django的配置文件
-    `-- templates            // HTML模板文件，包括首页，Footer等。
+    |-- settings.py           // Django的配置文件
+    `-- templates             // HTML模板文件，包括首页，Footer等。
    
 ``` 
 
