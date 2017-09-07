@@ -1,0 +1,26 @@
+## 一些概念
+- PaddleCloud-Server: 基于Django开发的WebServer，包括网站页面的serve，提交Kubernetes的逻辑实现
+- PaddleCloud-Client：基于Go语言开发的命令行程序，实现了提交PaddleCloud集群任务，操作PaddleCloud File System（PFS）的逻辑。
+- PFS：PaddleCloud提供的云端文件存储，支持基本的上传/下载/删除等文件操作。
+
+## 主要目录结构说明
+```bash
+|--demo                      // 提交PaddleCloud集群训练的Demo代码
+|--doc                       // 一些Design Doc和使用文档
+|--docker                    // 用来构建Job/PFS-Server的Docker Image的一些脚本
+`--go
+  |--paddlecloud             // PaddleCloud客户端
+  |--filemanager             // PFS客户端
+  `--cmd
+    `-paddlecloud            // PaddleCloud客户端主函数入口(包括PFS的客户端）
+|--k8s                       // 一些k8s的启动脚本
+`--paddlecloud               //PaddleCloud Server代码，基于Django框架的WebServer.
+  |--static                  // 静态文件存储目录，包括css，js以及图片等
+  `--paddlecloud
+    |-- settings.py          // Django的配置文件
+    `-- templates            // HTML模板文件
+``` 
+
+## 部署方式
+- 基于Kubernetes的部署：https://github.com/PaddlePaddle/cloud#run-on-kubernetes
+- 本地部署：https://github.com/PaddlePaddle/cloud#run-locally-without-docker
