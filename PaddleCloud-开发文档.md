@@ -64,3 +64,4 @@
     kubectrl create -f pfs_service.yaml
     kubectrl create -f pfs_deployment.yaml
     ```
+    配置文件模板在：<project_root>/k8s/
