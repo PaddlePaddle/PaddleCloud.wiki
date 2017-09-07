@@ -22,18 +22,19 @@
 ``` 
 
 ## 如何开发新的API
-  - 创建新的View实例,并实现相关的HTTP方法(get/post/put/update/...),例如：
+  - 创建新的View实例,并实现不同HTTP请求(get/post/put/update/...)的处理逻辑,例如：
     ```python
     class JobsView(APIView):
-    permission_classes = (permissions.IsAuthenticated,)
+    permission_classes = (permissions.IsAuthenticated,) // 表示需要认证的API
 
-    def get(self, request, format=None):
+    def get(self, request, format=None):  // 处理GET请求
         ...
     ```   
   - 在`padlecloud/paddlecloud/urls.py`中添加新的URL并绑定到上一步创建的View中：
     ```python
     url(r"^api/v1/jobs/", paddlejob.views.JobsView.as_view()),
     ```
+  - 更多Django REST Framework的文档详见：http://www.django-rest-framework.org
 
 ## 部署/构建方法
 - PaddleCloud Server
