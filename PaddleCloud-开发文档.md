@@ -2,6 +2,7 @@
 - **PaddleCloud Server**: 基于Django开发的WebServer，包括网站页面的serve，提交Kubernetes的逻辑实现
 - **PaddleCloud Client**：基于Go语言开发的命令行程序，实现了提交PaddleCloud集群任务的逻辑，同时也是PaddleCloud File System（PFS）的客户端，可以在本地操作云端数据。
 - **PFS Server**：PaddleCloud提供的云端文件存储，实现了对大文件的上传/下载/上传等操作。
+- **CephFS**: 开源的分布式系统，会作为PFS实际存储数据的服务
 
 ## 主要目录结构说明
 ```bash
@@ -24,6 +25,7 @@
     `-- templates             // HTML模板文件，包括首页，Footer等。
    
 ``` 
+
 
 ## 如何添加新的API
   - 创建新的View实例,并实现不同HTTP请求(get/post/put/update/...)的处理逻辑,例如：
