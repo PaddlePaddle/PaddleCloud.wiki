@@ -1,0 +1,3 @@
+## reader is not properly set
+
+In label_semantic_roles, the original test reader is directly pointing to train reader, and the dataset conll05 has only one batch of data. When one pass is done, there will be no more data feed from the iterator, which leads to "division by zero" error. [the fix](https://github.com/PaddlePaddle/cloud/pull/430) is to use dataset's reader and wrap it with paddle.batch.
