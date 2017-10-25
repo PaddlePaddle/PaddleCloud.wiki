@@ -15,5 +15,5 @@ When a trainer's pod is deleted, the whole job is waiting for his task timeout e
 389         return ErrPassAfter
 390     }
 ```
-So since an RPC function is an action, it should print info about `input` `context` `result` when it complete or return or in a loop or maybe blocked.And then, we can find what is doing otherwise one may think: "Oh, no, It hangs somewhere?".
+So since an RPC function is an action, it should print info about `input` `context` `result` when it complete or return or in a loop or maybe blocked for long time.And then, we can find what is doing otherwise one may think: "Oh, no, It hangs somewhere?".
 I'll add more logs later.
