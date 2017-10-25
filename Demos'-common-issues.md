@@ -19,5 +19,5 @@ So since an RPC function is an action, it should print info about `input` `conte
 I'll add more logs later.
 Maybe set error condition and check error or warning log should be included in the unit test.
 
-## Core dump due related to matrix CHECK_LT(index[i], (int)tableSize) fail
+## Core dump related to matrix CHECK_LT(index[i], (int)tableSize) fail
 this issue is caused by paddle.infer not provided with feed setting. this issue is fixed in book, but not synched to cloud repo. see [this fix](https://github.com/PaddlePaddle/cloud/pull/433) for more detail
