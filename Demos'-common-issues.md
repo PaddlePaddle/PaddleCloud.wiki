@@ -18,3 +18,6 @@ When a trainer's pod is deleted, the whole job is waiting for his task timeout e
 So since an RPC function is an action, it should print info about `input` `context` `result` when it complete or return or in a loop or maybe blocked for long time.And then, we can find what is doing otherwise one may think: "Oh, no, It hangs somewhere?".
 I'll add more logs later.
 Maybe set error condition and check error or warning log should be included in the unit test.
+
+## Core dump due related to matrix CHECK_LT(index[i], (int)tableSize) fail
+this issue is caused by paddle.infer not provided with feed setting. this issue is fixed in book, but not synched to cloud repo. see [this fix](https://github.com/PaddlePaddle/cloud/pull/433) for more detail
